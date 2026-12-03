@@ -1,4 +1,4 @@
-[![CI](https://github.com/badge.svg)](https://github.com)
+[![CI](https://github.com/oscar3adl/biblioteca/actions/workflows/ci.yml/badge.svg)](https://github.com/oscar3adl/biblioteca/actions/workflows/ci.yml)
 
 # Biblioteca del aula
 
