@@ -1,4 +1,4 @@
-[![CI](https://github.com)](https://github.com)
+[![CI](https://github.com/badge.svg)](https://github.com)
 
 # Biblioteca del aula
 
