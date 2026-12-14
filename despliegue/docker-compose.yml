@@ -1,0 +1,10 @@
+services:
+  app:
+    image: ${IMAGEN:?Define IMAGEN en .env}:${VERSION:?Define VERSION en .env}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5000:5000"
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?Define DATABASE_URL en .env}
+      SECRET_KEY: ${SECRET_KEY:?Define SECRET_KEY en .env}
+      APP_VERSION: ${VERSION}
